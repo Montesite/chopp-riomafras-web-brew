@@ -160,7 +160,7 @@ const Footer = () => {
               © {new Date().getFullYear()} Chopp RioMafra. Todos os direitos reservados.
             </p>
             <p>
-              CNPJ: 39.712.382/0001-11
+              CNPJ: 69.647.906/0001-07
             </p>
           </div>
         </div>
